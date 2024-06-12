@@ -1,0 +1,2 @@
+Welcome to the L- https://github.com/Huele102/L-.gitgit add all addhttps://github.com/Huele102/L-.gitĐây là message, bạn dùng để note những thay đổi để sau này dễ dò lại"
+https://github.com/Huele102/L-.gitgit push <:remote:> <:branch:>
